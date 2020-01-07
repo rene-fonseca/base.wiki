@@ -6,6 +6,8 @@ Copyright (C) 2000-2020 by René Møller Fonseca <rene.m.fonseca+base@gmail.com>
 
 Primary hosting at https://dev.azure.com/renefonseca/base
 
+API documentation is available at https://rene-fonseca.github.io/base-api
+
 ## Status
 
 [![Windows x64](https://dev.azure.com/renefonseca/base/_apis/build/status/rene-fonseca.base?branchName=master&jobName=windows&label=Windows%20x64)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=5&branchName=master)
