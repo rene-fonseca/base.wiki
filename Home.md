@@ -26,5 +26,7 @@ API documentation is available at https://rene-fonseca.github.io/base-api
 [![Ubuntu Sparc64](https://dev.azure.com/renefonseca/base/_apis/build/status/rene-fonseca.base?branchName=master&jobName=ubuntu_sparc64&label=Ubuntu%20Sparc64)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=5&branchName=master)
 [![wasm32](https://dev.azure.com/renefonseca/base/_apis/build/status/rene-fonseca.base?branchName=master&jobName=wasm32&label=WebAssembly%2032)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=5&branchName=master)
 
-Daily build:
-[![Ubuntu 19.04](https://dev.azure.com/renefonseca/base/_apis/build/status/base%20daily?branchName=master&jobName=ubuntu19_04_x64&label=Ubuntu%2019.04)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=2&branchName=master)
+### Daily builds
+[![Ubuntu 19.04](https://dev.azure.com/renefonseca/base/_apis/build/status/base%20daily?branchName=master&jobName=ubuntu19_04_x64&label=Ubuntu%2019.04)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=7&branchName=master)
+[![Amazon Linux](https://dev.azure.com/renefonseca/base/_apis/build/status/base%20daily?branchName=master&jobName=amazonlinux_x64&label=Amazon%20Linux)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=7&branchName=master)
+[![Debian](https://dev.azure.com/renefonseca/base/_apis/build/status/base%20daily?branchName=master&jobName=debian_x64&label=Debian)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=7&branchName=master)
