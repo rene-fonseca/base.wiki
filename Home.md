@@ -25,3 +25,6 @@ API documentation is available at https://rene-fonseca.github.io/base-api
 [![Ubuntu S390x](https://dev.azure.com/renefonseca/base/_apis/build/status/rene-fonseca.base?branchName=master&jobName=ubuntu_s390x&label=Ubuntu%20S390x)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=5&branchName=master)
 [![Ubuntu Sparc64](https://dev.azure.com/renefonseca/base/_apis/build/status/rene-fonseca.base?branchName=master&jobName=ubuntu_sparc64&label=Ubuntu%20Sparc64)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=5&branchName=master)
 [![wasm32](https://dev.azure.com/renefonseca/base/_apis/build/status/rene-fonseca.base?branchName=master&jobName=wasm32&label=WebAssembly%2032)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=5&branchName=master)
+
+Daily build:
+[![Ubuntu 19.04](https://dev.azure.com/renefonseca/base/_apis/build/status/base%20hosted?branchName=master&jobName=ubuntu19_04&label=Ubuntu%2019.04)](https://dev.azure.com/renefonseca/base/_build/latest?definitionId=2&branchName=master)
