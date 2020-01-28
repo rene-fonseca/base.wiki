@@ -4,7 +4,7 @@ These guidelines apply to the Base Framework implementation and not third-party 
 
 1. Regardless of these guidelines the implementation MUST still be as compatible with third-party code as possible. Common issue is #define's with single word in third-party headers which may need to be #undef'ed.
 2. Do NOT use new[] and delete[]. Use Allocator or similar classes instead if array is required. It is easy to add delete[]/delete mismatches.
-3. Use ```_throw``` instead of ```throw``` to allow runtime hook of thrown exceptions.
+3. Use ```_throw/_rethrow``` instead of ```throw``` to allow runtime hook of thrown exceptions.
 4. Only throw types derived from ```Exception```.
 
 # Headers
