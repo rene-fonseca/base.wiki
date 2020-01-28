@@ -3,9 +3,10 @@ These guidelines apply to the Base Framework implementation and not third-party 
 # General
 
 1. Regardless of these guidelines the implementation MUST still be as compatible with third-party code as possible. Common issue is #define's with single word in third-party headers which may need to be #undef'ed.
-2. Do NOT use new[] and delete[]. Use Allocator or similar classes instead if array is required. It is easy to add delete[]/delete mismatches.
-3. Use ```_throw/_rethrow``` instead of ```throw``` to allow runtime hook of thrown exceptions.
-4. Only throw types derived from ```Exception```.
+2. Implementation is done in C++11 for high portability although later standards do have some nice features.
+3. Do NOT use new[] and delete[]. Use Allocator or similar classes instead if array is required. It is easy to add delete[]/delete mismatches.
+4. Use ```_throw/_rethrow``` instead of ```throw``` to allow runtime hook of thrown exceptions.
+5. Only throw types derived from ```Exception```.
 
 # Headers
 
@@ -16,4 +17,5 @@ These guidelines apply to the Base Framework implementation and not third-party 
 # Sources
 
 1. A header should generally be accompanied with a corresponding source file to simplify diagnostic of compile errors.
-2. Add a unit test when a new feature is added.
+2. Add a unit test when a new feature is added. See ```TEST_REGISTER```in ```base/UnitTest.h```.
+3. Third-party dependencies MUST be registered via ```MODULE_REGISTER```in ```base/Module.h``` to allow automatic runtime detection of such dependencies.
