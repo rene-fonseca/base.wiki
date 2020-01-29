@@ -9,3 +9,5 @@ For ```String``` you have to remember to handle that size/length of string is no
 ```String``` and ```WideString``` has all the relevant casts so you do not need to explicitly do conversions. However, if you need to convert from ```std::string``` and ```std::wstring``` you will need to use the ```StdString``` class.
 
 ```String``` and ```WideString``` are so common that these do not use template implementation so make it easier to look at compiler errors, stack traces, and similar.
+
+```WideString``` supports ISO codes up to 0x7ffffff. But when integrating with other applications you may need to ensure that you only pass Unicode codes up to 0x10ffff.
