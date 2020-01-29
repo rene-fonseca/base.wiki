@@ -12,7 +12,7 @@ These guidelines apply to the Base Framework implementation and not third-party 
 # Style
 
 1. Use 2 spaces for indents. Do NOT use TABs.
-2. Always include EOL as end of files.
+2. Always include EOL at end of files.
 3. Stay below 120 chars for line length.
 
 # Headers
