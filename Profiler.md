@@ -13,7 +13,7 @@ You can reduce the number of events by setting limits on waiting and memory with
 The Profiler also gathers key performance information per thread which you can then extract for your own analysis.
 
 Using Profiler:
-```
+```cpp
 Profiler::open("profiler.json");
 Profiler::setUseStackFrames(true);
 Profiler::start();
