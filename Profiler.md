@@ -1,0 +1,22 @@
+The Base Framework (BASE) comes with its own simple profiler. The profiler outputs the Google Trace format as documented at https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview. This can be visualized easily in your browser.
+
+The profiler supports key metrics like memory allocation/deallocated, IO, timing, and resource acquisition. BASE always uses the Profiler through out the implementation. However, if you use third-party code, you  will need to add the relevant Profiler info yourself.
+
+You can use the provided tasks (automation objects) like Task, WaitTask, IOReadTask, and IOWriteTask to add common profiling info for your own code.
+
+The Profiler records all events in memory, so you should not keep the profiler running for a long time or you could run out of memory. The events are allocated in reasonable sized chunks to keep performance ok and not cause significant timing spikes. You can use the Profiler to gather data for unexpected failures for CI which do not reproduce easily locally.
+
+You can turn/off the Profiler globally as any time with ```Profiler::start()``` and ```Profiler::stop()```. You can also turn off profiling for specific threads at any time using the ```Profiler::SuspendProfiling``` automation object so you only get the relevant code profiled. Note that ```Profiler::SuspendProfiling``` supports nesting so you do not need to care about recursion issues. If you do not want any info for a thread you simple put ```Profiler::SuspendProfiling``` right at the threads entry function. The Profiler is available in both Debug and Release builds. The overhead is not significant in general but you should not be profiling inner loops anyway. The Profiler has support for storing the stack traces (disabled by default) but this can give some undesired overhead. You can enable stack traces with ```Profiler::setUseStackFrames()```.
+
+You can reduce the number of events by setting limits on waiting and memory with ```Profiler::setMinimumWaitTime()``` and ```Profiler::setMinimumHeapSize()```. If you are only interested in stack frames from a specific module you can filter these modules using the pattern given by ```Profiler::setStackPattern()```.
+
+The Profiler also gathers key performance information per thread which you can then extract for your own analysis.
+
+Using Profiler:
+```
+Profiler::open("profiler.json");
+Profiler::setUseStackFrames(true);
+Profiler::start();
+// do something
+Profiler::close();
+```
