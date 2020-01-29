@@ -10,7 +10,7 @@ You can turn/off the Profiler globally as any time with ```Profiler::start()``` 
 
 You can reduce the number of events by setting limits on waiting and memory with ```Profiler::setMinimumWaitTime()``` and ```Profiler::setMinimumHeapSize()```. If you are only interested in stack frames from a specific module you can filter these modules using the pattern given by ```Profiler::setStackPattern()```.
 
-The Profiler also gathers key performance information per thread which you can then extract for your own analysis.
+The Profiler also gathers key performance information per thread which you can then extract for your own analysis (see ```Thread::getPerformanceCounters()```).
 
 Using Profiler:
 ```cpp
