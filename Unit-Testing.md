@@ -140,7 +140,7 @@ For *Azure DevOps* pipeline you would call the unit testing for macOS/GNU/Linux 
 
 ## Platforms
 
-Some platforms like WASM / WebAssembly to not allow files to be written. So in this case we can tell unittesting to return the JUnit result over stdout/stderr by given using stdout or stderr as the path e.g. ```--junit stderr```.
+Some platforms like WASM / WebAssembly do not allow files to be written. So in this case we can tell unittesting to return the JUnit result over stdout/stderr by given using stdout or stderr as the path e.g. ```--junit stderr```.
 
 A working *Azure DevOps* snippet could look like this:
 
