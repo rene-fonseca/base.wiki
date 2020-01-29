@@ -4,7 +4,7 @@ It is generally easy to add support for both new architectures and OS'es.
 
 ## New architecture
 
-The commonly required work consists of adding a new architecture symbol in ```<base/platforms/symbols.h>``` and set _COM_AZURE_DEV__BASE__ARCH in ```<base/configuration.h>```. Most code is implemented as architecture-independent. So generally you only need to check a few places like <base/concurrency/AtomicCounter.h>. Just search for _COM_AZURE_DEV__BASE__ARCH to find relevant places to review.
+The commonly required work consists of adding a new architecture symbol in ```<base/platforms/symbols.h>``` and set _COM_AZURE_DEV__BASE__ARCH in ```<base/configuration.h>```. Most code is implemented as architecture-independent. So generally you only need to check a few places like ```<base/concurrency/AtomicCounter.h>```. Just search for _COM_AZURE_DEV__BASE__ARCH to find relevant places to review.
 
 ## New OS
 
@@ -12,7 +12,7 @@ The commonly required work consists of adding a new OS symbol in ```<base/platfo
 
 ## New compiler
 
-Add a new compiler symbol in ```<base/platforms/symbols.h>```and set _COM_AZURE_DEV__BASE__COMPILER in ```<base/configuration.h>```. Tweaking of ```CMakeLists.txt``` is likely required. E.g. for adding compiler flags to disable unique warnings that cannot easily be avoided.
+Add a new compiler symbol in ```<base/platforms/symbols.h>```and set _COM_AZURE_DEV__BASE__COMPILER in ```<base/configuration.h>```. And then you simply start adding special cases using ```#if (_COM_AZURE_DEV__BASE__COMPILER == _COM_AZURE_DEV__BASE__COMPILER_LLVM) ... #endif```. Tweaking of ```CMakeLists.txt``` is likely required. E.g. for adding compiler flags to disable unique warnings that cannot easily be avoided.
 
 
 You should always use the indirect defines ```_COM_AZURE_DEV__BASE__*``` over the defines provided by the compiler to make it easy to search through code.
