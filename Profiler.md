@@ -26,3 +26,7 @@ Profiler::close();
 You can load the profiling result in Google Chrome. Simple open *More Tools* -> *Developer Tools*, activate the *Performance* tab, and pick *Load Profile* from the right-click menu.
 
 ![](https://user-images.githubusercontent.com/58829966/73363086-54087200-42a8-11ea-9583-2a0e6e9414a5.png)
+
+Alternatively, you can open the url "chrome://tracing/" in Google Chrome to get access to the legacy interface for *Chrome Tracing*.
+
+If you do not have *Google Chrome* installed, you can use the online viewer at https://chromedevtools.github.io/timeline-viewer/.
