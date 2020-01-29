@@ -106,3 +106,28 @@ $ ./testsuite/unittesting --stackTrace
 The unit testing system has built-in support for *Azure DevOps* and *GitHub* at the time of writing. This means that you will get nice colorization using ANSI escape codes and that tests will include direct URLs to the test as well as the line of failure in the repo (this makes it fast to triage directly from the browser). Example Pipeline is available at https://dev.azure.com/renefonseca/base/_build?definitionId=2&_a=summary.
 
 ![](https://user-images.githubusercontent.com/58829966/73359893-228ca800-42a2-11ea-852b-005ea95d82e7.png)
+
+For *Azure DevOps* pipeline you would call the unit testing for Windows with a snippet similar to this:
+
+```yaml
+  - task: CmdLine@2
+    displayName: 'Run tests'
+    continueOnError: true
+    inputs:
+      script: |
+        set PATH=%PATH%;$(System.DefaultWorkingDirectory)/build/Debug
+        $(System.DefaultWorkingDirectory)/build/testsuite/Debug/unittesting --junit $(System.DefaultWorkingDirectory)/build/junit.xml
+      workingDirectory: $(System.DefaultWorkingDirectory)/build
+```
+
+For *Azure DevOps* pipeline you would call the unit testing for macOS/GNU/Linux with a snippet similar to this:
+
+```
+  - task: CmdLine@2
+    displayName: 'Run tests'
+    continueOnError: true
+    inputs:
+      script: |
+        ./testsuite/unittesting --junit junit.xml
+      workingDirectory: $(System.DefaultWorkingDirectory)/build
+```
