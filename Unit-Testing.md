@@ -23,11 +23,24 @@ public:
     TEST_ASSERT(3 < 4); // SIMPLE TEST
     TEST_HERE(A); // TELL TEST THAT THIS POINT MUST BE REACHED DURING EXECUTION
 
+    if (TEST_INLINE_ASSERT(4 < 5)) { // SIMPLE TEST INSIDE AN EXPRESSION
+      // do something
+    }
+
+    TEST_PRINT("Hello, World!"); // JUST PRINT TO OUTPUT FOR TEST
+
+    String value = "123";
+    TEST_EQUAL(value, "123"); // TEST THAT EXPRESSION IS EQUAL TO GIVEN VALUE
+                              // EXPRESSION IS AUTOMATICALLY PRINTED IF UNEQUAL
+
     try {
       MyClass* myObject = new MyClass();
     } catch (Exception& e) {
       TEST_NOT_HERE(B);
     }
+
+    Array<String> a{"123"};
+    TEST_EXCEPTION(as.getAt(as.getSize()), OutOfRange); // VERIFY THAT EXPRESSION GIVES EXCEPTION
   }
 };
 
