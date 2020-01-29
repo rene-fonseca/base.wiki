@@ -1,7 +1,7 @@
-# Exceptions
+## Exceptions
 
 TODO
 
-# Stack Traces
+## Stack Traces
 
 TODO
