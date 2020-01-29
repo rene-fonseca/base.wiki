@@ -3,3 +3,37 @@ The Base framework (BASE) includes a built-in unit testing system. It is recomme
 The unit testing is handled by the ```UnitTest``` class.
 
 TODO
+
+You should always consider to make a new test as you add a feature. A test implementation can look like this:
+
+```cpp
+#if defined(_COM_AZURE_DEV__BASE__TESTS) // USE A GLOBAL DEFINE TO EASILY AVOID TESTS IN RELEASE BUILDS
+
+class TEST_CLASS(MyClass) : public UnitTest { // ALWAYS USE 'TEST_CLASS' FOR THE ACTUAL TEST CLASS
+public:
+
+  TEST_PRIORITY(500); // YOU CAN SET MANY FLAGS/ ON THE TEST TO CONTROL THE TEST EXECUTION
+  TEST_PROJECT("myproject"); // YOU CAN PUT THE TEST INTO A PROJECT FOR EASY FILTERING
+
+  void run() override // THE ENTRY FUNCTION OF THE TEST
+  {
+    TEST_DECLARE_HERE(A); // DECLARE HERE POINT WHICH MUST BE REACHED DURING EXECUTION
+    TEST_DECLARE_NOT_HERE(B); // DECLARE HERE POINT WHICH MUST NOT BE REACHED DURING EXECUTION
+    
+    TEST_ASSERT(3 < 4); // SIMPLE TEST
+    TEST_HERE(A); // TELL TEST THAT THIS POINT MUST BE REACHED DURING EXECUTION
+
+    try {
+      MyClass* myObject = new MyClass();
+    } catch (Exception& e) {
+      TEST_NOT_HERE(B);
+    }
+  }
+};
+
+TEST_REGISTER(MyClass); // THIS REGISTERS THE TEST WITH THE UNIT TEST MANAGER
+
+#endif
+```
+
+```TEST_REGISTER``` will register the test with minimal overhead and does specifically not do any memory allocations to avoid global initialization issues.
