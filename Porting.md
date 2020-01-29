@@ -16,3 +16,7 @@ Add a new compiler symbol in ```<base/platforms/symbols.h>```and set _COM_AZURE_
 
 
 You should always use the indirect defines ```_COM_AZURE_DEV__BASE__*``` over the defines provided by the compiler to make it easy to search through code.
+
+## Automatic testing
+
+When a new platform is added it is recommended that the platform is automatically tested in a build pipeline. It can be tricky to get a pipeline set up for all cases, though. You really need either hosting or a good emulator. Sometimes cross compiling without testing is all that is possible though.
