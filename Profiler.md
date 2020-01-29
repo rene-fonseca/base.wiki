@@ -30,3 +30,5 @@ You can load the profiling result in Google Chrome. Simple open *More Tools* -> 
 Alternatively, you can open the url "chrome://tracing/" in Google Chrome to get access to the legacy interface for *Chrome Tracing*.
 
 If you do not have *Google Chrome* installed, you can use the online viewer at https://chromedevtools.github.io/timeline-viewer/.
+
+Another viewer is *Perfetto* available at https://ui.perfetto.dev/#!/viewer.
