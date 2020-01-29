@@ -1,6 +1,6 @@
 BASE supports many different architectures and OS'es.
 
-It is generally easy to add support for both new architectures and OS'es.
+It is generally easy to add support for new architectures, OS'es, and compilers.
 
 ## New architecture
 
