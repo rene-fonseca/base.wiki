@@ -87,6 +87,7 @@ TEST base/collection/ArrayMap [1/1] (100%)
 
 ===============================================================================
 TOTAL PASSED: 1/1
-TOTAL PROCESSING TIME: 0.313867 ms```
+TOTAL PROCESSING TIME: 0.313867 ms
+```
 
 ADD EXAMPLE OUTPUT
