@@ -49,4 +49,18 @@ TEST_REGISTER(MyClass); // THIS REGISTERS THE TEST WITH THE UNIT TEST MANAGER
 
 ```TEST_REGISTER``` will register the test with minimal overhead and does specifically not do any memory allocations to avoid global initialization issues.
 
-Note that all modules built on BASE will register their tests for global availability. This allows full testing your entire project. However, you can always filter the tests so you only see what is relevant to you (see ```TEST_PROJECT```).
+Note that all modules built on BASE will register their tests for global availability. This allows full testing of your entire project and can capture side effects of separate libraries. However, you can always filter the tests so you only see what is relevant to you (see ```TEST_PROJECT```).
+
+The BASE test suite includes a program ```unittesting``` to run the unit tests from the command line.
+
+Run all tests:
+```shell
+./testsuite/unittesting
+```
+
+Run all tests matching the pattern:
+```shell
+./testsuite/unittesting "*MyClass*"
+```
+
+ADD EXAMPLE OUTPUT
