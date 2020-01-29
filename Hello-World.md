@@ -1,6 +1,6 @@
 Your first program:
 
-```
+```cpp
 #include <base/Application.h>
 #include <base/string/FormatOutputStream.h>
 
