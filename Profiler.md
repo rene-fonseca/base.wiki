@@ -20,3 +20,9 @@ Profiler::start();
 // do something
 Profiler::close();
 ```
+
+## Visualization
+
+You can load the profiling result in Google Chrome. Simple open *More Tools* -> *Developer Tools*, activate the *Performance* tab, and pick *Load Profile* from the right-click menu.
+
+![](https://user-images.githubusercontent.com/58829966/73363086-54087200-42a8-11ea-9583-2a0e6e9414a5.png)
