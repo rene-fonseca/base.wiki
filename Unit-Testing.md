@@ -53,14 +53,40 @@ Note that all modules built on BASE will register their tests for global availab
 
 The BASE test suite includes a program ```unittesting``` to run the unit tests from the command line.
 
-Run all tests:
+Run all tests and generate JUnit result:
 ```shell
-./testsuite/unittesting
+./testsuite/unittesting --junit junit.xml
 ```
 
 Run all tests matching the pattern:
 ```shell
 ./testsuite/unittesting "*MyClass*"
 ```
+
+You can force output of passed tests with --verbose mode.
+```console
+$ ./testsuite/unittesting "*ArrayMap*" --verbose
+===============================================================================
+TEST base/collection/ArrayMap [1/1] (100%)
+  Source: base/collection/ArrayMap.cpp
+  PASSED: '(std::is_default_constructible<ArrayMap<String, String> >())' at line 31
+  PASSED: '(std::is_copy_constructible<ArrayMap<String, String> >())' at line 32
+  PASSED: '(std::is_copy_assignable<ArrayMap<String, String> >())' at line 33
+  PASSED: '(std::is_move_constructible<ArrayMap<String, String> >())' at line 34
+  PASSED: '(std::is_move_assignable<ArrayMap<String, String> >())' at line 35
+  PASSED: 'm3.hasKey("2")' at line 42
+  PASSED: 'c1' at line 50
+  PASSED: 'c1.getSize() == 5' at line 51
+  PASSED: 'c1.getValue("key3") == "value3"' at line 53
+  PASSED: 'c1.hasKey("key2")' at line 67
+  PASSED: 'c1.find("key2")' at line 68
+  PASSED: '!c1' at line 77
+  PASSED: 'ht2.getSize() == 1' at line 81
+  PASSED: 'ht3.getSize() == 2' at line 83
+  PASSED:14 FAILED:0 ELAPSED:0.129ms RUN:#1 USER:108ms SYSTEM:22ms
+
+===============================================================================
+TOTAL PASSED: 1/1
+TOTAL PROCESSING TIME: 0.313867 ms```
 
 ADD EXAMPLE OUTPUT
