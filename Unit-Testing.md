@@ -112,4 +112,4 @@ TOTAL PROCESSING TIME: 2.355396 ms
 FAILED TESTS: [base/collection/ArrayMap]
 ```
 
-ADD EXAMPLE OUTPUT
+![](https://user-images.githubusercontent.com/58829966/73359049-40590d80-42a0-11ea-9c48-870aaaccff39.png)
