@@ -24,11 +24,11 @@ APPLICATION_STUB(HelloWorldApplication);
 ```
 
 Build with *cmake*:
-```
+```shell
 cmake . 
 ```
 
 Run program:
-```
+```shell
 ./hello
 ```
