@@ -2,7 +2,7 @@ BASE has 2 primary classes for handling strings: ```String``` and ```WideString`
 
 For String the assumption is that encoding is UTF-8. But you can pass it any byte string - but it is then up to you to handle the encoding yourself. Having \0 inside the string is also fine. However, anything after the first \0 will often be discarded. E.g. when called system APIs.
 
-For WideString the encoding is UCS-4. Note that it doesn't use wchar. This is to ensure that we get exactly one character per code.
+For WideString the encoding is UCS-4. Note that it doesn't use wchar. This is to ensure that we get exactly one character per code. This causes some difference for Windows which uses UTF-16 for encoding of wstring which can result in 2 codes per character.
 
 For String you have to remember to handle that size/length of string is not the same as number of characters in the string. You can use WideString for code where this is important.
 
