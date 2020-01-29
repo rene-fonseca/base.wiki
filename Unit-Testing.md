@@ -2,6 +2,8 @@ The Base framework (BASE) includes a built-in unit testing system. It is recomme
 
 The unit testing is handled by the ```UnitTest``` class. The test results are output in JUnit format and works fine with common CI systems like *Azure DevOps*.
 
+## Make a test
+
 You should always consider to make a new test as you add a feature. A test implementation can look like this:
 
 ```cpp
@@ -51,6 +53,9 @@ TEST_REGISTER(MyClass); // THIS REGISTERS THE TEST WITH THE UNIT TEST MANAGER
 
 Note that all modules built on BASE will register their tests for global availability. This allows full testing of your entire project and can capture side effects of separate libraries. However, you can always filter the tests so you only see what is relevant to you (see ```TEST_PROJECT```).
 
+
+## Running your tests
+
 The BASE test suite includes a program ```unittesting``` to run the unit tests from the command line.
 
 Run all tests and generate JUnit result:
@@ -95,3 +100,9 @@ You can enable stack traces for failures:
 $ ./testsuite/unittesting --stackTrace
 ```
 ![](https://user-images.githubusercontent.com/58829966/73359049-40590d80-42a0-11ea-9c48-870aaaccff39.png)
+
+## CI integrations
+
+The unit testing system has built-in support for *Azure DevOps* and *GitHub* at the time of writing. This means that you will get nice colorization using ANSI escape codes and that tests will include direct URLs to the test as well as the line of failure in the repo (this makes it fast to triage directly from the browser). Example Pipeline is available at https://dev.azure.com/renefonseca/base/_build?definitionId=2&_a=summary.
+
+![](https://user-images.githubusercontent.com/58829966/73359893-228ca800-42a2-11ea-852b-005ea95d82e7.png)
