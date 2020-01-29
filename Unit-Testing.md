@@ -90,4 +90,26 @@ TOTAL PASSED: 1/1
 TOTAL PROCESSING TIME: 0.313867 ms
 ```
 
+You can enable stack traces for failures:
+```
+$ ./testsuite/unittesting "*ArrayMap*" --stackTrace
+===============================================================================
+TEST base/collection/ArrayMap [1/1] (100%)
+  Source: base/collection/ArrayMap.cpp
+  FAILED: 'ht2.getSize() == 99999999' at line 81
+Stack trace: THREAD=Test base/collection/ArrayMap [ID=1]
+  0: 0x000101c28980+0ce2 libbase.0.9.dylib!base::_TEST_ArrayMap::run()
+  1: 0x000101bb44a0+0183 libbase.0.9.dylib!base::UnitTest::runImpl()
+  2: 0x000101bba1e0+002f libbase.0.9.dylib!base::UnitTestManager::runTest(base::Reference<base::UnitTest>)
+  3: 0x000101bc0cf0+00df libbase.0.9.dylib!base::TestingThread::run()
+  4: 0x000101dc50f0+00be libbase.0.9.dylib!base::Thread::entry(base::Thread*)
+  5: 0x7fff6d77bdd1+0094 libsystem_pthread.dylib!_pthread_start
+  PASSED:13 FAILED:1 ELAPSED:3.173ms RUN:#1
+
+===============================================================================
+TOTAL PASSED: 0/1
+TOTAL PROCESSING TIME: 2.355396 ms
+FAILED TESTS: [base/collection/ArrayMap]
+```
+
 ADD EXAMPLE OUTPUT
