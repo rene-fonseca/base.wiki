@@ -46,3 +46,5 @@ fout << Format::subst(
     format() << 12345, format() << HEX << 12345, format() << ZEROPAD << setWidth(10) << 12345
   ) << ENDL;
 ```
+
+```format()``` is just a shorthand for ```StringOutputStream``` which has an automatic flush and cast to ```String```. If you find yourself using a lot of formatting you can just make your own even shorter ```typedef StringOutputStream f;```.
