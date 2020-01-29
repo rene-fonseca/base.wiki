@@ -39,7 +39,7 @@ public:
       TEST_NOT_HERE(B);
     }
 
-    Array<String> a{"123"};
+    Array<String> as{"123"};
     TEST_EXCEPTION(as.getAt(as.getSize()), OutOfRange); // VERIFY THAT EXPRESSION GIVES EXCEPTION
   }
 };
