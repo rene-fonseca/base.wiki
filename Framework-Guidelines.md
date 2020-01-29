@@ -9,6 +9,12 @@ These guidelines apply to the Base Framework implementation and not third-party 
 5. Use ```_throw/_rethrow``` instead of ```throw``` to allow runtime hook of thrown exceptions.
 6. Only throw types derived from ```Exception```.
 
+# Style
+
+1. Use 2 spaces for indents. Do NOT use TABs.
+2. Always include EOL as end of files.
+3. Stay below 120 chars for line length.
+
 # Headers
 
 1. Use ```#pragma once``` to ensure single inclusion of header implementation.
