@@ -4,10 +4,6 @@ These guidelines apply to the Base Framework implementation and not third-party 
 
 1. Regardless of these guidelines the implementation MUST still be as compatible with third-party code as possible. Common issue is #define's with single word in third-party headers which may need to be #undef'ed.
 2. Do NOT include code copyrighted by other parties.
-3. Implementation is done in C++11 for high portability although later standards do have some nice features.
-4. Do NOT use new[] and delete[]. Use Allocator or similar classes instead if array is required. It is easy to add delete[]/delete mismatches.
-5. Use ```_throw/_rethrow``` instead of ```throw``` to allow runtime hook of thrown exceptions.
-6. Only throw types derived from ```Exception```.
 
 # Style
 
@@ -17,7 +13,12 @@ These guidelines apply to the Base Framework implementation and not third-party 
 
 # Implementation
 
-1. Always initialize variables. Unless otherwise justified due to performance issues. Leave a comment in such cases.
+1. Implementation is done in C++11 for high portability although later standards do have some nice features.
+2. Do NOT use new[] and delete[]. Use Allocator or similar classes instead if array is required. It is easy to add delete[]/delete mismatches.
+3. Use ```_throw/_rethrow``` instead of ```throw``` to allow runtime hook of thrown exceptions.
+4. Only throw types derived from ```Exception``` and always throw by value (not pointer).
+5. Only catch exceptions as mutable. E.g. ```catch (Exception& e) {}```.
+6. Always initialize variables. Unless otherwise justified due to performance issues. Leave a comment in such cases.
 
 # Headers
 
