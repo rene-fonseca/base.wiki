@@ -107,6 +107,12 @@ The unit testing system has built-in support for *Azure DevOps* and *GitHub* at 
 
 ![](https://user-images.githubusercontent.com/58829966/73359893-228ca800-42a2-11ea-852b-005ea95d82e7.png)
 
+You can force ANSI codes for *Azure DevOps* with a snippet like this:
+```
+variables:
+  CLICOLOR_FORCE: 1
+```
+
 For *Azure DevOps* pipeline you would call the unit testing for Windows with a snippet similar to this:
 
 ```yaml
