@@ -122,7 +122,7 @@ For *Azure DevOps* pipeline you would call the unit testing for Windows with a s
 
 For *Azure DevOps* pipeline you would call the unit testing for macOS/GNU/Linux with a snippet similar to this:
 
-```
+```yaml
   - task: CmdLine@2
     displayName: 'Run tests'
     continueOnError: true
