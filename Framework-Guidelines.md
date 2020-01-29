@@ -17,7 +17,7 @@ These guidelines apply to the Base Framework implementation and not third-party 
 
 # Implementation
 
-1. Always initializes variables. Unless otherwise justified due to performance issues. Leave a comment in such cases.
+1. Always initialize variables. Unless otherwise justified due to performance issues. Leave a comment in such cases.
 
 # Headers
 
