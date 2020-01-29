@@ -15,6 +15,10 @@ These guidelines apply to the Base Framework implementation and not third-party 
 2. Always include EOL at end of files.
 3. Stay below 120 chars for line length.
 
+# Implementation
+
+1. Always initializes variables. Unless otherwise justified due to performance issues. Leave a comment in such cases.
+
 # Headers
 
 1. Use ```#pragma once``` to ensure single inclusion of header implementation.
