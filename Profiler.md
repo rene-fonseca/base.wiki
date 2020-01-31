@@ -33,6 +33,22 @@ You can also use the online viewer at https://chromedevtools.github.io/timeline-
 
 Another viewer is *Perfetto* available at https://ui.perfetto.dev/#!/viewer.
 
-Features    | Description
-:---        | :---
-Hi
+## Feature overview
+
+Features        | Description
+:---            | :---
+Stack traces    | You can get the full stack trace for all. Stack traces does add some overhead why it is turned off by default. You can enable stack traces with ```Profiler::getUseStackFrames()```.
+Exceptions      | When an exception is thrown you will get the exception type tracked an the message associated with it if any.
+Named resources | You can give a resource a name which will be recorded upon creation. A resource is a class that derives from ```Resource```.
+
+# Tasks
+
+Task           | Description
+:---           | :---
+ComputeTask    | Used for general tracking of potentially long computations. Note that you have base::ComputeTask available to avoid direct dependency on ```<base/Profiler.h>```.
+SecurityTask   | Allows tracking of security related scopes. You can specify the security severity with the task.
+
+
+## Considerations
+
+1. Should we allow individual tasks to be turned on/off globally or is it enough to be able to suppress profiling for a thread?
