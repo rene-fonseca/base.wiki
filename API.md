@@ -1,0 +1,1 @@
+The full BASE API reference is available https://rene-fonseca.github.io/base-api.
