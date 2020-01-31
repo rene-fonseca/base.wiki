@@ -13,6 +13,8 @@ try {
 }
 ```
 
+You should always throw exception by value. And you should catch the exceptions by mutable reference (i.e. ```catch (Exception&)``` instead of ```(const Exception&)``` and ```catch (Exception)``` to avoid compiler issues.
+
 ## Stack Traces
 
 BASE supports stack trace using the *StackFrame* class. You can customize the output style using ```StackFrame::toStream()```.
