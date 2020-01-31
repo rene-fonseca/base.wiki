@@ -10,7 +10,7 @@ These guidelines apply to the Base Framework implementation and not third-party 
 1. Use 2 spaces for indents. Do NOT use TABs.
 2. Always include EOL at end of files.
 3. Stay below 120 chars for line length.
-4. Methods and variables use *thisIsMyMethod* style.
+4. Methods and variables use *thisIsMyMethod*/*thisIsMyVariable* style.
 5. Constants use upper case *THIS_IS_MY_CONSTANT* style.
 6. Classes use *ThisIsMyClass* style.
 
