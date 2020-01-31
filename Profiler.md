@@ -37,6 +37,7 @@ Another viewer is *Perfetto* available at https://ui.perfetto.dev/#!/viewer.
 
 Features        | Description
 :---             | :---
+Filter events    | You can reduce recording of many irrelevant events using ```Profiler::setMinimumWaitTime()``` and ```Profiler::setMinimumHeapSize()```.
 Suppress scopes  | You can turn off profiling for any scope with ```Profiler::SuspendProfiling```.
 Stack traces     | You can get the full stack trace for all. Stack traces does add some overhead why it is turned off by default. You can enable stack traces with ```Profiler::getUseStackFrames()```. You can filter the stack frames to modules using ```Profiler::setStackPattern()```.
 Exceptions       | When an exception is thrown you will get the exception type tracked an the message associated with it if any.
