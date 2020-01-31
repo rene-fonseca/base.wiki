@@ -45,8 +45,12 @@ IO buffers       | You can enable tracking of IO buffers. You can control the gl
 
 ## Tasks
 
+The Profiler comes with several predefined tasks. A task is a common which takes time to complete. Hence it is implemented as an automation class which track an entire scope. If you need to record an event you can use either ```Profiler::
+pushSignal()``` or ```Profiler::pushInstant()```. You can always add your own. A task has a name and a category so you can use either to filter to tasks of interest during review.
+
 Task           | Description
 :---           | :---
+Task           | General task to track a scope.
 ComputeTask    | Used for general tracking of potentially long computations. Note that you have base::ComputeTask available to avoid direct dependency on ```<base/Profiler.h>```.
 SecurityTask   | Allows tracking of security related scopes. You can specify the security severity with the task.
 
