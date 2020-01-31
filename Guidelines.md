@@ -10,6 +10,9 @@ These guidelines apply to the Base Framework implementation and not third-party 
 1. Use 2 spaces for indents. Do NOT use TABs.
 2. Always include EOL at end of files.
 3. Stay below 120 chars for line length.
+4. Methods and variables use *thisIsMyMethod* style.
+5. Constants use upper case *THIS_IS_MY_CONSTANT* style.
+6. Classes use *ThisIsMyClass* style.
 
 # Implementation
 
@@ -19,6 +22,8 @@ These guidelines apply to the Base Framework implementation and not third-party 
 4. Only throw types derived from ```Exception``` and always throw by value (not pointer).
 5. Only catch exceptions as mutable. E.g. ```catch (Exception& e) {}```.
 6. Always initialize variables. Unless otherwise justified due to performance issues. Leave a comment in such cases.
+7. Avoid #define's and use enums whenever possible. Single word defines should be avoided completely to be naming clashes.
+8. In general all #define's use the long unique prefix *_COM_AZURE_DEV__BASE__*. Only in special cases are we skipping the prefix.
 
 # Headers
 
