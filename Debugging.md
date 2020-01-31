@@ -2,7 +2,7 @@
 
 BASE has its own Exception class set which you should use to get the best experience. In particular you should use _throw ad _rethrow respectively instead of the throw keyword. _throw and _rethrow will automatically collect type information and stack trace to make it easier to diagnose issues. You can still throw non-BASE exceptions (e.g. when using third-party libraries) but this will not provide the same insights.
 
-```
+```cpp
 try {
   Integer integer("1234");
   if ((integer < 0) || (integer > 0xffff)) {
