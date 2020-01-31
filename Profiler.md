@@ -60,6 +60,7 @@ ResourceCreateTask | Task for tracking creation of resources.
 ComputeTask        | Used for general tracking of potentially long computations. Note that you have ```base::ComputeTask``` available to avoid direct dependency on ```<base/Profiler.h>```.
 SecurityTask       | Allows tracking of security related scopes. You can specify the security severity with the task.
 UITask             | Tracking of user interface tasks.
+RenderingTask      | Tracking of rendering tasks.     
 
 ## Other considerations
 
