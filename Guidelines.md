@@ -13,7 +13,7 @@ These guidelines apply to the Base Framework implementation and not third-party 
 
 # Implementation
 
-1. Implementation is done in C++11 for high portability although later standards do have some nice features.
+1. Implementation is done in C++11 for high portability although later standards do have some nice features. Code MUST still be C++14 and C++17 compatible.
 2. Do NOT use new[] and delete[]. Use Allocator or similar classes instead if array is required. It is easy to add delete[]/delete mismatches.
 3. Use ```_throw/_rethrow``` instead of ```throw``` to allow runtime hook of thrown exceptions.
 4. Only throw types derived from ```Exception``` and always throw by value (not pointer).
