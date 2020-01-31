@@ -20,3 +20,8 @@ You should always throw exceptions by value. And you should catch the exceptions
 BASE supports stack traces using the *StackFrame* class. You can customize the output style using ```StackFrame::toStream()```. When the stack trace is initialized only the stack frame addresses are collected. Only once the stack trace is formatted will the symbols be resolved.
 
 ![](https://user-images.githubusercontent.com/58829966/73550813-91563680-4445-11ea-98d6-8f5e34071287.png)
+
+
+## Profiler
+
+BASE includes its own profiling feature. See the page Profiler.
