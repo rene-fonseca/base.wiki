@@ -38,7 +38,7 @@ Another viewer is *Perfetto* available at https://ui.perfetto.dev/#!/viewer.
 Features        | Description
 :---             | :---
 Suppress scopes  | You can turn off profiling for any scope with ```Profiler::SuspendProfiling```.
-Stack traces     | You can get the full stack trace for all. Stack traces does add some overhead why it is turned off by default. You can enable stack traces with ```Profiler::getUseStackFrames()```.
+Stack traces     | You can get the full stack trace for all. Stack traces does add some overhead why it is turned off by default. You can enable stack traces with ```Profiler::getUseStackFrames()```. You can filter the stack frames to modules using ```Profiler::setStackPattern()```.
 Exceptions       | When an exception is thrown you will get the exception type tracked an the message associated with it if any.
 Named resources  | You can give a resource a name which will be recorded upon creation. A resource is a class that derives from ```Resource```.
 IO buffers       | You can enable tracking of IO buffers. You can control the global IO buffer tracking with Profiler::setCaptureIO(). And you can set the IO tracking for a scope with automation class ```Profiler::CaptureIO```. You specify the maximum size of the buffers to record.
