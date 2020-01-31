@@ -48,13 +48,18 @@ IO buffers       | You can enable tracking of IO buffers. You can control the gl
 The Profiler comes with several predefined tasks. A task is a common which takes time to complete. Hence it is implemented as an automation class which track an entire scope. If you need to record an event you can use either ```Profiler::
 pushSignal()``` or ```Profiler::pushInstant()```. You can always add your own. A task has a name and a category so you can use either to filter to tasks of interest during review.
 
-Task           | Description
-:---           | :---
-Task           | General task to track a scope.
-ComputeTask    | Used for general tracking of potentially long computations. Note that you have base::ComputeTask available to avoid direct dependency on ```<base/Profiler.h>```.
-SecurityTask   | Allows tracking of security related scopes. You can specify the security severity with the task.
+Task               | Description
+:---               | :---
+Task               | General task to track a scope.
+WaitTask           | Task for tracking blocking scopes like waiting for a mutex.
+IOTask             | General IO task.
+IOReadTask         | Tracks reading of data. Meta info includes bytes read and partial buffer content.
+IOWriteTask        | Tracks writing of data. Meta info includes bytes written and partial buffer content.
+ResourceCreateTask | Task for tracking creation of resources.
+ComputeTask        | Used for general tracking of potentially long computations. Note that you have base::ComputeTask available to avoid direct dependency on ```<base/Profiler.h>```.
+SecurityTask       | Allows tracking of security related scopes. You can specify the security severity with the task.
 
 
-## Considerations
+## Other considerations
 
 1. Should we allow individual tasks to be turned on/off globally or is it enough to be able to suppress profiling for a thread?
