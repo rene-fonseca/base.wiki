@@ -12,7 +12,7 @@ These guidelines apply to the Base Framework implementation and not third-party 
 3. Stay below 120 chars for line length.
 4. Methods and variables use *thisIsMyMethod*/*thisIsMyVariable* style.
 5. Constants including enum values use upper case *THIS_IS_MY_CONSTANT* style.
-6. Classes and enums use *ThisIsMyClass*/*ThisIsMyEnum*/ style.
+6. Classes and enums use *ThisIsMyClass*/*ThisIsMyEnum* style.
 
 # Implementation
 
