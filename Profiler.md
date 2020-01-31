@@ -56,7 +56,7 @@ IOTask             | General IO task.
 IOReadTask         | Tracks reading of data. Meta info includes bytes read and partial buffer content.
 IOWriteTask        | Tracks writing of data. Meta info includes bytes written and partial buffer content.
 ResourceCreateTask | Task for tracking creation of resources.
-ComputeTask        | Used for general tracking of potentially long computations. Note that you have base::ComputeTask available to avoid direct dependency on ```<base/Profiler.h>```.
+ComputeTask        | Used for general tracking of potentially long computations. Note that you have ```base::ComputeTask``` available to avoid direct dependency on ```<base/Profiler.h>```.
 SecurityTask       | Allows tracking of security related scopes. You can specify the security severity with the task.
 
 
