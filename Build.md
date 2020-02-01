@@ -52,4 +52,4 @@ The macro ```_COM_AZURE_DEV__BASE__CHECK_SHARED_STATIC()``` ensures that you lin
 
 ```_COM_AZURE_DEV__BASE__CHECK_VERSION()``` validates that the framework has a compatible major version from what was expected at compile time for your project.
 
-And ```_COM_AZURE_DEV__BASE__CHECK_DEBUG_RELEASE()``` ensure that you do not mix debug and release builds.
+And ```_COM_AZURE_DEV__BASE__CHECK_DEBUG_RELEASE()``` ensure that you do not mix debug and release builds. If you get a system error with missing symbol "_COM_AZURE_DEV__BASE__BUILD_RELEASE" you are likely trying to use the debug build of the framework instead of the release build. And if the missing symbol is "_COM_AZURE_DEV__BASE__BUILD_DEBUG" then you are trying to use the release build instead of the expected debug build.
