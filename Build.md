@@ -48,7 +48,7 @@ The framework is set up to automatically detect conflicts at runtime such that y
 
 The runtime checks at done in the application stub that is run when you use ```APPLICATION_STUB``` to tell which entry function to run. However, you can call the checks explicitly also. Which is relevant when you are developing a library rather than an executable.
 
-The macro ```_COM_AZURE_DEV__BASE__CHECK_SHARED_STATIC()``` ensures that you link against a matching shared/static build.
+The macro ```_COM_AZURE_DEV__BASE__CHECK_SHARED_STATIC()``` ensures that you link against a matching shared/static build. If you get a linking error with missing symbol "_COM_AZURE_DEV__BASE__BUILD_SHARED" you are likely trying to use the static build of the framework instead of the dynamic/shared build. And if the missing symbol is "_COM_AZURE_DEV__BASE__BUILD_STATIC" then you are trying to use the dynamic/shared build instead of the expected static build.
 
 ```_COM_AZURE_DEV__BASE__CHECK_VERSION()``` validates that the framework has a compatible major version from what was expected at compile time for your project.
 
