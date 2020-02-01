@@ -9,7 +9,7 @@ Reference<Resource> create()
 {
   Reference<Resource> resource = new Resource();
   // do something
-  if (error case) {
+  if (gotError) {
     return nullptr;
   }
   return resource;
