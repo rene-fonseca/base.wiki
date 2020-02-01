@@ -39,3 +39,17 @@ cmake --build .. --config Debug --target install -- -j 4
 testing\unittesting
 ctest . -C Debug
 ```
+
+## Debug and Release conflicts
+
+Debug and release builds are NOT compatible. This is because a few classes (e.g. ```DynamicObject```) have extra data members to simplify issue diagnostics.
+
+The framework is set up to automatically detect conflicts at runtime such that you generally cannot by accident use a wrong library.
+
+The runtime checks at done in the application stub that is run when you use ```APPLICATION_STUB``` to tell which entry function to run. However, you can call the checks explicitly also. Which is relevant when you are developing a library rather than an executable.
+
+The macro ```_COM_AZURE_DEV__BASE__CHECK_SHARED_STATIC()``` ensures that you link against a matching shared/static build.
+
+```_COM_AZURE_DEV__BASE__CHECK_VERSION()``` validates that the framework has a compatible major version from what was expected at compile time for your project.
+
+And ```_COM_AZURE_DEV__BASE__CHECK_DEBUG_RELEASE()``` ensure that you do not mix debug and release builds.
