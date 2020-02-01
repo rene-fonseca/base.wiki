@@ -152,3 +152,6 @@ A working *Azure DevOps* snippet could look like this:
     continueOnError: true
     workingDirectory: $(Build.BinariesDirectory)
 ```
+
+The available tests are listed here:
+https://dev.azure.com/renefonseca/base/_search?action=contents&text=%22class%20TEST_CLASS%22&type=code&pageSize=25&filters=ProjectFilters%7Bbase%7D&result=DefaultCollection%2Fbase%2Fbase%2FGBmaster%2F
