@@ -66,3 +66,8 @@ RenderingTask      | Tracking of rendering tasks.
 
 1. Should we allow individual tasks to be turned on/off globally or is it enough to be able to suppress profiling for a thread?
 2. Add resource ID for IO events.
+
+## Missing visualization features
+
+1. Would be nice to be able to auto-highlight all events with the same resource/object.
+2. Would be nice to see bandwidth without storing it in JSON.
