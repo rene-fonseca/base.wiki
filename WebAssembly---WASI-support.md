@@ -8,5 +8,11 @@ https://dev.azure.com/renefonseca/base/_search?text=%22%3D%20_COM_AZURE_DEV__BAS
 Exceptions are currently supported by WASI SDK / WebAssembly. But code will run fine as long as you do NOT hit a ```throw```.
 
 For now you will get a message like this:
-> Throwing: Exception 'base::FileNotFound' was raised by 'base::File' with message 'Unable to open file.'.
-> UNSUPPORTED throw: __cxa_throw() - program will halt!
+```
+Throwing: Exception 'base::FileNotFound' was raised by 'base::File' with message 'Unable to open file.'.
+UNSUPPORTED throw: __cxa_throw() - program will halt!
+```
+
+## Stack traces
+
+Stack traces are currently not supported.
