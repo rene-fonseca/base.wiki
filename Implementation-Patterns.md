@@ -21,3 +21,5 @@ bool initialize()
   return resource;
 }
 ```
+
+ATTENTION: You should ensure that globals do not have cyclic dependencies. This can cause a runtime crash or deadlock.
