@@ -54,8 +54,8 @@ fout << Format::subst(
 BASE supports ANSI escape codes and will auto-detect is these are likely supported by the stdout/stderr handles. You can also check this your self using either:
 
 ```cpp
-FileDescriptor::getStandardOutput().isTerminal()
-FileDescriptor::getStandardError().isTerminal()
+FileDescriptor::getStandardOutput().isTerminal();
+FileDescriptor::getStandardError().isTerminal();
 ```
 
 BASE supports the CLICOLOR standard (see https://bixense.com/clicolors/). And can be used to get colors in your *Azure DevOps* build pipeline.
