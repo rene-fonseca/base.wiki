@@ -9,3 +9,4 @@ Exceptions are currently supported by WASI SDK / WebAssembly. But code will run 
 
 For now you will get a message like this:
 > Throwing: Exception 'base::FileNotFound' was raised by 'base::File' with message 'Unable to open file.'.
+> UNSUPPORTED throw: __cxa_throw() - program will halt!
