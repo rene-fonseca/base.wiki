@@ -16,3 +16,7 @@ UNSUPPORTED throw: __cxa_throw() - program will halt!
 ## Stack traces
 
 Stack traces are currently not supported.
+
+# Theading
+
+WASI/wasmtime runs single threaded only for now.
