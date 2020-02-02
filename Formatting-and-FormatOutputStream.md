@@ -60,4 +60,6 @@ FileDescriptor::getStandardError().isTerminal();
 
 BASE supports the CLICOLOR standard (see https://bixense.com/clicolors/). And can be used to get colors in your *Azure DevOps* build pipeline.
 
+You can use the ```ANSIEscapeSequence``` class for easy access to the commonly supported features. Note that many features are not supported across terminals.
+
 You can enable ANSI codes to the Windows legacy prompt. For now BASE will not auto-enable ANSI code in this case. You can enable ANSI codes by setting this Windows Registry key (https://github.com/rene-fonseca/base/blob/master/other/Enable%20ANSI%20codes%20for%20cmd.reg). If you use Windows a lot it is recommended that you switch to the new Windows Terminal app instead (https://github.com/microsoft/terminal).
