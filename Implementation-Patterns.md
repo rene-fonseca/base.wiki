@@ -15,7 +15,7 @@ Reference<Resource> create()
   return resource;
 }
 
-bool initialize()
+Reference<Resource> getResource()
 {
   static Reference<Resource> resource = create(); // compiler will ensure MT-safety here
   return resource;
