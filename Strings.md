@@ -11,3 +11,7 @@ For ```String``` you have to remember to handle that size/length of string is no
 ```String``` and ```WideString``` are so common that these do not use template implementation so make it easier to look at compiler errors, stack traces, and similar.
 
 ```WideString``` supports ISO codes up to 0x7ffffff. But when integrating with other applications you may need to ensure that you only pass Unicode codes up to 0x10ffff.
+
+## Implementation
+
+```String``` and ```WideString``` use reference counting internally which makes copy-by-value no-cost. If you modify the content a copy will be made automatically. This also means that you should not request the internal buffer for mutable access if you only need non-modifying access or you will get an expensive copy.
