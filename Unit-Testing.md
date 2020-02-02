@@ -39,6 +39,10 @@ public:
       TEST_NOT_HERE(B);
     }
 
+    if (TEST_IS_DEFINED("mysymbol")) { // only run if symbol is defined -- see unittesting --define
+      fout << "Hello, from test." << ENDL;
+    }
+
     Array<String> as{"123"};
     TEST_EXCEPTION(as.getAt(as.getSize()), OutOfRange); // VERIFY THAT EXPRESSION GIVES EXCEPTION
   }
