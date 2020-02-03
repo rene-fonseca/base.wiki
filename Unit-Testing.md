@@ -182,7 +182,7 @@ It is important to be able to reproduce failures for easier diagnosing. If your 
 
 ## Externals
 
-Some tests may have dependencies on resources that are not reliably going to be available. You can use ```TEST_EXTERNAL()``` to tag such tests - in which case these will not automatically be run. You have to explicitly request these to be run using the ```--externals``` option.
+Some tests may have dependencies on resources that are not reliably going to be available (e.g. cloud services). You can use ```TEST_EXTERNAL()``` to tag such tests - in which case these will not automatically be run. You have to explicitly request these to be run using the ```--externals``` option.
 
 ```shell
 ./testsuite/unittesting --externals
