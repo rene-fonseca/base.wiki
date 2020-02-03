@@ -167,3 +167,22 @@ A working *Azure DevOps* snippet could look like this:
 The available tests are listed here:
 
 https://dev.azure.com/renefonseca/base/_search?action=contents&text=%22class%20TEST_CLASS%22&type=code&pageSize=25&filters=ProjectFilters%7Bbase%7D&result=DefaultCollection%2Fbase%2Fbase%2FGBmaster%2F
+
+## Linking
+
+When linking your code with a test, the linker may determine that a translation unit is unused and discard it. You can force the translation unit to be included by using ```_COM_AZURE_DEV__BASE__ADD_DEPENDENCY(MyTest)```.
+
+## Additional
+
+Sometimes it is desired to be able to control the behavior at execution time. E.g. for outputting extra info about the state of the test. You can use the ```--define``` option to send name-value pairs to the tests. Use the *=* as separator for name and value. E.g. ```--define name=value```.
+
+```
+if (TEST_IS_DEFINED("mysymbol")) { // only run if symbol is defined -- see unittesting --define
+  fout << "Hello, from test." << ENDL;
+}
+```
+
+E.g.
+```shell
+./testsuite/unittesting "*ObjectModel" --define writeResults
+```
