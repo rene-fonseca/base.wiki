@@ -184,5 +184,5 @@ if (TEST_IS_DEFINED("mysymbol")) { // only run if symbol is defined -- see unitt
 
 E.g.
 ```shell
-./testsuite/unittesting "*ObjectModel" --define writeResults
+./testsuite/unittesting "*ObjectModel*" --define writeResults
 ```
