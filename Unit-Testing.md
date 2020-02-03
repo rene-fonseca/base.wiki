@@ -172,6 +172,14 @@ https://dev.azure.com/renefonseca/base/_search?action=contents&text=%22class%20T
 
 When linking your code with a test, the linker may determine that a translation unit is unused and discard it. You can force the translation unit to be included by using ```_COM_AZURE_DEV__BASE__ADD_DEPENDENCY(MyTest)```.
 
+## Reproducibility
+
+It is important to be able to reproduce failures for easier diagnosing. If your tests have undesired side-effects (e.g. due to shared global state) these may cause other tests to fail depending on the execution order. So by default, the unit tests are run in a sorted order by priority first and then ID. You can still request tests to be run in random order once in a while:
+
+```shell
+./testsuite/unittesting --randomize
+```
+
 ## Externals
 
 Some tests may have dependencies on resources that are not reliably going to be available. You can use ```TEST_EXTERNAL()``` to tag such tests - in which case these will not automatically be run. You have to explicitly request these to be run using the ```--externals``` option.
