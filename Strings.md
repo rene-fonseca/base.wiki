@@ -15,3 +15,5 @@ For ```String``` you have to remember to handle that size/length of string is no
 ## Implementation
 
 ```String``` and ```WideString``` use reference counting internally which makes copy-by-value no-cost. If you modify the content a copy will be made automatically. This also means that you should not request the internal buffer for mutable access if you only need non-modifying access or you will get an expensive copy.
+
+Another benefit is that since copying of strings does NOT cause any exceptions; You can preserve ```noexcept``` on many of your methods.
