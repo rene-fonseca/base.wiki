@@ -72,6 +72,11 @@ Run all tests matching the pattern:
 ./testsuite/unittesting "*MyClass*"
 ```
 
+Lists all available tests:
+```shell
+./testsuite/unittesting --list
+```
+
 You can force output of passed tests with --verbose mode.
 ```console
 $ ./testsuite/unittesting "*ArrayMap*" --verbose
