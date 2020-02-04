@@ -1,0 +1,10 @@
+Translation can be done via the global function ```translate``` which replaces the given literal or String with the translated text for the active translation.
+
+```Translate``` returns a ```String``` which allows substitution using % syntax by calling default operator().
+
+```cpp
+String get()
+{
+  return translate("Hi, my name is %1 %2")("John", "Doe");
+}
+```
