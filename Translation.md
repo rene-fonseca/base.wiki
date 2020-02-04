@@ -16,3 +16,12 @@ String get()
   return translate(u8"Hi, my name is %1 %2 ")("John", "Doe");
 }
 ```
+
+Alternative request for translation:
+
+```cpp
+String get()
+{
+  return "Hi, my name is %1 %2"_translate("John", "Doe");
+}
+```
