@@ -8,3 +8,11 @@ String get()
   return translate("Hi, my name is %1 %2")("John", "Doe");
 }
 ```
+
+Or for UTF-8 literal:
+```cpp
+String get()
+{
+  return translate(u8"Hi, my name is %1 %2 ")("John", "Doe");
+}
+```
