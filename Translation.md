@@ -2,6 +2,8 @@ Translation can be done via the global function ```translate``` which replaces t
 
 ```Translate``` returns a ```String``` which allows substitution using % syntax by calling default operator().
 
+It it recommended that the message being translated is kept in ASCII-only.
+
 ```cpp
 String get()
 {
