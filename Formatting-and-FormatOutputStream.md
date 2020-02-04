@@ -39,15 +39,22 @@ FormatOutputStream& operator<<(FormatOutputStream& stream, const Array<TYPE>& va
 Conventionally, string substitution and styles have been mixed together - e.g. ```printf(TRANSLATABLE("My test %10s"), buffer)```. But this can cause security issues. In particular, when the formatting is coming from a translated message. For BASE, substitution and and style are separate so the translation does not need to be concerned about the formatting/style:
 
 ```cpp
-#define TRANSLATABLE(text) text
-
 fout << Format::subst(
-  TRANSLATABLE("The value is %1 = %2 = %3."),
+  translate("The value is %1 = %2 = %3."),
     format() << 12345, format() << HEX << 12345, format() << ZEROPAD << setWidth(10) << 12345
   ) << ENDL;
 ```
 
 ```format()``` is just a shorthand for ```StringOutputStream``` which has an automatic flush and cast to ```String```. If you find yourself using a lot of formatting you can just make your own even shorter ```typedef StringOutputStream f;```.
+
+You can also use the ```String``` default operator to do substituion:
+```cpp
+void test()
+{
+  String a = String("%1")("My variable");
+  String b = "%1"_s("My variable"); // _s suffix is shorthand to get String
+}
+```
 
 ## ANSI escape codes
 
