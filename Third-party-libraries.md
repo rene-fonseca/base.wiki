@@ -12,7 +12,7 @@ You can get a dump of the modules in use with the included testsuite tool *modul
 ./testsuite/module
 ```
 
-The runtime will export the modules in use as a text dump, JSON, and CVS for easy integration with legal review workflows.
+The runtime will export the modules in use as a text dump, JSON, and CSV for easy integration with legal review workflows.
 
 ```
 ===============================================================================
