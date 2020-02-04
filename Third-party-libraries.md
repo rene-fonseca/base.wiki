@@ -12,7 +12,7 @@ You can get a dump of the modules in use with the included testsuite tool *modul
 ./testsuite/module
 ```
 
-The runtime will export the modules in use as a text dump, JSON, and CSV for easy integration with legal review workflows.
+The runtime will export the modules in use as a text dump, JSON, XML, and CSV for easy integration with legal review workflows.
 
 ```
 ===============================================================================
@@ -67,3 +67,13 @@ MODULE:
 ===============================================================================
 TOTAL RECALLED: 6/6
 ```
+
+You can also send the modules to a REST service for automated integration:
+
+```shell
+./testsuite/module --submit https:://intranet.mydomain.com/thirdparty?project=myproject
+echo $?
+```
+
+The submitted JSON includes the platform info:
+![](https://user-images.githubusercontent.com/58829966/73764519-78b28d00-4773-11ea-95c0-309a38dce928.png)
