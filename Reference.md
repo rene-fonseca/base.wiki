@@ -4,6 +4,8 @@ The benefit here is that we only need to manage a single pointer (i.e. we avoid 
 
 It is supported and safe to convert a native pointer to a Reference at any time as long as there is at least one existing Reference holding the object. Just make sure to handle MT-safety when transferring ownership of objects between threads.
 
+```Reference<TYPE>``` is so common that the ```R<TYPE>``` shorthand is available also.
+
 ```cpp
 void helper(Reference<MyClass> value);
 
