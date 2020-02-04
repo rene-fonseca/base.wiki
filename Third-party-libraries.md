@@ -71,7 +71,7 @@ TOTAL RECALLED: 6/6
 You can also send the modules to a REST service for automated integration:
 
 ```shell
-./testsuite/module --token MYBEARERTOKEN --submit https:://intranet.mydomain.com/thirdparty?project=myproject
+./testsuite/modules --token MYBEARERTOKEN --submit https:://intranet.mydomain.com/thirdparty?project=myproject
 echo $?
 ```
 
