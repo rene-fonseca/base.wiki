@@ -22,6 +22,20 @@ BASE supports stack traces using the *StackFrame* class. You can customize the o
 ![](https://user-images.githubusercontent.com/58829966/73550813-91563680-4445-11ea-98d6-8f5e34071287.png)
 
 
+## Asserts
+
+You can use ```BASSERT``` and ``ÌNLINE_ASSERT```to validate runtime conditions. The asserts are not checked in release builds by default. ```BASSERT``` will NOT preserve the expression being checked and ``ÌNLINE_ASSERT``` will preserve the expression.
+
+```cpp
+BASSERT((3 < 4) && !"This is my description"); // no code will be kept in release builds
+
+if (INLINE_ASSERT(3 < 4)) { // expression will always be kept
+                            // but code for validation will be included in release builds
+}
+
+INLINE_ASSERT(getStatus() == 0); // getStatus() will be called in release builds
+```
+
 ## Profiler
 
 BASE includes its own profiling feature. See the page Profiler.
