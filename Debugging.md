@@ -24,7 +24,7 @@ BASE supports stack traces using the *StackFrame* class. You can customize the o
 
 ## Asserts
 
-You can use ```BASSERT``` and ``ÌNLINE_ASSERT``` to validate runtime conditions. The asserts are not checked in release builds by default. ```BASSERT``` will NOT preserve the expression being checked and ```ÌNLINE_ASSERT``` will preserve the expression.
+You can use ```BASSERT``` and ```ÌNLINE_ASSERT``` to validate runtime conditions. The asserts are not checked in release builds by default. ```BASSERT``` will NOT preserve the expression being checked and ```ÌNLINE_ASSERT``` will preserve the expression.
 
 ```cpp
 BASSERT((3 < 4) && !"This is my description"); // no code will be kept in release builds
