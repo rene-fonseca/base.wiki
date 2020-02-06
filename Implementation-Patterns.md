@@ -62,3 +62,5 @@ void doit()
   r1.useit(); // should fail since closed
 }
 ```
+
+When adding new resources, you should consider adding direct tracking support in the ```Profiler``` also.
