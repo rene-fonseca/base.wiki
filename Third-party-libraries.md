@@ -76,4 +76,6 @@ echo $?
 ```
 
 The submitted JSON includes the platform info:
-![](https://user-images.githubusercontent.com/58829966/73764519-78b28d00-4773-11ea-95c0-309a38dce928.png)
+<div>
+<img width="400" alt="portfolio_view" src="https://user-images.githubusercontent.com/58829966/73764519-78b28d00-4773-11ea-95c0-309a38dce928.png">
+</div>
