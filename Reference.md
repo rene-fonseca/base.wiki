@@ -15,7 +15,7 @@ void MyClass::myMethod()
 }
 ```
 
-It is possible to add/remove references explicitly but this is not recommended. Exceptions and other failures might trigger leaks because a reference never got removed. However, one trick for global objects, that MUST never be destructed, is to increment the reference count once.
+It is possible to add/remove references explicitly but this is not recommended. Exceptions and other failures might trigger leaks because a reference never got removed. However, one trick for global objects, that MUST never be destructed, is to increment the reference count once. You can use the automation class ```ReferencePreventDestruction``` to prevent destruction of the object in question when constructing referenced counted objects on the stack rather than the heap. Normally you should just construct objects on the heap - but there may be cases where this is not always desired.
 
 ```cpp
 void helper(Reference<MyClass> object)
@@ -27,9 +27,10 @@ void initialize()
 {
   MyClass myObject;
   // reference count is 0
-
-  ReferenceCountedObject::ReferenceImpl(myObject).addReference(); // prevent destruction of object
+  ReferencePreventDestruction preventDestruction(myObject); // prevent destruction of object
   // reference count is 1
+
+  // ReferenceCountedObject::ReferenceImpl(myObject).addReference(); // prevent destruction of object
 
   helper(&myObject); // reference count is 2 temporarily
 
