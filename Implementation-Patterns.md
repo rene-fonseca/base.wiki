@@ -26,7 +26,7 @@ ATTENTION: You should ensure that globals do not have cyclic dependencies. This 
 
 ## Resources
 
-Use an internal reference counted handle to avoid issues with copying by value.
+Use an internal reference counted handle to avoid issues with copying by value. It is generally undesired to throw exceptions in destructors - so it is always good to have a way to avoid this possibility by providing a way to detach the handle before destruction. Similarly it is good to have the option to construct invalid handles and delay actual resource acquisition until a later time.
 
 ```cpp
 class Resource : public Object {
