@@ -39,3 +39,25 @@ INLINE_ASSERT(getStatus() == 0); // getStatus() will be called in release builds
 ## Profiler
 
 BASE includes its own profiling feature. See the page Profiler.
+
+## Instance counting
+
+The can manually track leaks and similar using the ```InstanceCounter``` class. This provides automatic MT-safe per class tracking.
+
+```cpp
+class MyObject : public InstanceCounter<MyObject> {
+public:
+};
+
+void run()
+{
+  MyObject o1;
+  MemorySize instances = getInstanceCount<MyObject>(); // 1
+  MyObject o2;
+  instances = getInstanceCount<MyObject>(); // 2
+  instances = getInstanceDestructionCount<MyObject>(); // 0
+  instances = getInstanceCountFor(o2);
+  instances = getInstanceDestructionCountFor(o2);
+  instances = getInstanceDestructionCount<MyObject>();
+}
+```
