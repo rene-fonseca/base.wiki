@@ -60,6 +60,7 @@ void doit()
   r2.useit();
   r2.close();
   r1.useit(); // should fail since closed
+  r2.close(); // multiple closes should be allowed
 }
 ```
 
