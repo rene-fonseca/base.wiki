@@ -7,3 +7,7 @@ The containers use reference counting which means that you can return containers
 ## Compatibility with StdC++
 
 Some platforms allow the BASE containers to be used with the StdC++ generic algorithms. However, some implementations do NOT allow this due to type constraints to only StdC++ type in the iterator implementation.
+
+## Performance
+
+If you have a requirement for performance you probably want to consider using the StdC++ generic implementation locally. If you just need to transfer data between components you should stick to BASE containers.
