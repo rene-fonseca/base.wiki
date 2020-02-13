@@ -59,14 +59,14 @@ void test()
 ```Format::subst()``` falls back to conversion to ```String``` via ```FormatOutputStream```. So you can substitute any type as long as you define the ```FormatOutputStream& operator<<(FormatOutputStream& stream, THETYPE)```.
 
 ```cpp
- class MyClass {
- public:
- };
+class MyClass {
+public:
+};
   
- FormatOutputStream& operator<<(FormatOutputStream& stream, const MyClass& value)
- {
-   return stream << "MyClass";
- }
+FormatOutputStream& operator<<(FormatOutputStream& stream, const MyClass& value)
+{
+  return stream << "MyClass";
+}
  
 void doit()
 {
