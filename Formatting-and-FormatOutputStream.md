@@ -56,6 +56,10 @@ void test()
 }
 ```
 
+```Format::subst()``` falls back to conversion to ```String``` via ```FormatOutputStream```. So you can substitute any type as long as you define the ```FormatOutputStream& operator<<(FormatOutputStream& stream, THETYPE)```.
+
+```Format::subst()``` has been implemented so it avoids use of temporary buffers for common cases.
+
 ## ANSI escape codes
 
 BASE supports ANSI escape codes and will auto-detect is these are likely supported by the stdout/stderr handles. You can also check this your self using either:
