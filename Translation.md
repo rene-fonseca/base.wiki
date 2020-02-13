@@ -15,7 +15,7 @@ Or for UTF-8 literal:
 ```cpp
 String get()
 {
-  return translate(u8"Hi, my name is %1 %2 ")("John", "Doe");
+  return translate(u8"Hi, my name is %1 %2")("John", "Doe");
 }
 ```
 
