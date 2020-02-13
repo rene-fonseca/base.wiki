@@ -188,6 +188,8 @@ Some tests may have dependencies on resources that are not reliably going to be 
 ./testsuite/unittesting --externals
 ```
 
+Some tests need to write files which can be put into a per test folder by using ```String UnitTest::makeFolder()```. You can change the default root folder using the ```--testFolder``` option.
+
 ## Defines
 
 Sometimes it is desired to be able to control the behavior at execution time. E.g. for outputting extra info about the state of the test. You can use the ```--define``` option to send name-value pairs to the tests. Use the *=* as separator for name and value. E.g. ```--define name=value```.
