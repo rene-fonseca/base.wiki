@@ -58,6 +58,22 @@ void test()
 
 ```Format::subst()``` falls back to conversion to ```String``` via ```FormatOutputStream```. So you can substitute any type as long as you define the ```FormatOutputStream& operator<<(FormatOutputStream& stream, THETYPE)```.
 
+```cpp
+ class MyClass {
+ public:
+ };
+  
+ FormatOutputStream& operator<<(FormatOutputStream& stream, const MyClass& value)
+ {
+   return stream << "MyClass";
+ }
+ 
+void doit()
+{
+  fout << Format::subst("The value is '%1'.", MyClass()) << ENDL;
+}
+```
+
 ```Format::subst()``` has been implemented so it avoids use of temporary buffers for common cases.
 
 ## ANSI escape codes
