@@ -24,7 +24,7 @@ Run unittesting:
 start()
 ```
 
-Wishes for *cling*:
+Wishlist for *cling*:
 1. #pragma to provide help/API URL per library for use with '?'. E.g.:
 >#pragma add_api_url(namespace url convention)
 
