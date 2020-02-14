@@ -10,6 +10,8 @@ Run debug build by providing search folder for the library and the include files
 cling -std=c++11 -LDebug -I . -U NDEBUG -D_COM_AZURE_DEV__BASE__DEBUG
 ```
 
+When running and you need to check if you are in Debug or Release mode you can simply run ```sizeof(DynamicObject)```. 8 bytes will mean release and 16 will mean debug.
+
 BASE includes a shorthand ```start()``` entry point when using *cling*. This will run the application with arguments set to just "cling".
 ```cpp
 #include <testsuite/Array.cpp>
