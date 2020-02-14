@@ -18,6 +18,12 @@ BASE includes a shorthand ```start()``` entry point when using *cling*. This wil
 start()
 ```
 
+Run unittesting:
+```cpp
+#include <testsuite/unittesting.cpp>
+start()
+```
+
 Wishes for *cling*:
 1. #pragma to provide help/API URL per library for use with '?'. E.g.:
 #pragma add_api_url(namespace url convention)
