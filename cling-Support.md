@@ -28,3 +28,7 @@ Wishes for *cling*:
 
 3. #pragma to support jump to online code search for library:
 https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filters=Projects%7Bbase%7D&includeFacets=false
+
+4. Add support for library search paths via environment variable CLING_LIBRARY_PATH similar to LD_LIBRARY_PATH.
+
+5. Add support for include search paths via environment variable CLING_INCLUDE.
