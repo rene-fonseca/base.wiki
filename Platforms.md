@@ -50,3 +50,4 @@ Solaris 11         | SPARC64  |         |            | No access yet
 HP-UX 11i v2       | PA-RISC  |         |            | No access yet
 AIX 7.2            | PowerPC  |         |            | No access yet
 RHEL 8             | PowerPC  |         |            | No access yet
+macOS/cling        | x86_64   | cling   |            | Runs interactively
