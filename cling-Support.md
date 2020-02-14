@@ -5,6 +5,11 @@ Run release build by providing search folder for the library and the include fil
 cling -std=c++11 -LRelease -I .
 ```
 
+Run debug build by providing search folder for the library and the include files and setting/unsetting symbols:
+```shell
+cling -std=c++11 -LDebug -I . -U NDEBUG -D_COM_AZURE_DEV__BASE__DEBUG
+```
+
 BASE includes a shorthand ```start()``` entry point when using *cling*. This will run the application with arguments set to just "cling".
 ```cpp
 #include <testsuite/Array.cpp>
