@@ -1,6 +1,23 @@
-BASE works with cling.
+BASE works with *cling*.
 
 Run release build by providing search folder for the library and the include files:
 ```shell
 cling -std=c++11 -LRelease -I .
 ```
+
+BASE includes a shorthand ```start()``` entry point when using *cling*. This will run the application with arguments set to just "cling".
+```cpp
+#include <testsuite/Array.cpp>
+start()
+```
+
+Wishes for *cling*:
+1. #pragma to provide help/API URL per library for use with '?'. E.g.:
+#pragma add_api_url(namespace url convention)
+#pragma add_api_url(base https://rene-fonseca.github.io/base-api/ DOXYGEN)
+
+2. #pragma for linking to online repo.
+#pragma add_repo_url(namespace url)
+
+3. #pragma to support jump to online code search for library:
+https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filters=Projects%7Bbase%7D&includeFacets=false
