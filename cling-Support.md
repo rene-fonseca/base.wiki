@@ -24,6 +24,11 @@ Run unittesting:
 start()
 ```
 
+Running from the command line:
+```shell
+cling -std=c++11 -LRelease -I . testsuite/unittesting.cpp 'start();'
+```
+
 Wishlist for *cling*:
 1. #pragma to provide help/API URL per library for use with '?'. E.g.:
 >#pragma add_api_url(namespace url convention)
