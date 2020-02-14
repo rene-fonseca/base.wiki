@@ -40,4 +40,4 @@ https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filte
 
 5. Add support for include search paths via environment variable CLING_INCLUDE.
 
-6. Add support for specific version for ```#pragma cling load("libbase" VERSION)```. Where VERSION could be a define in the header.
+6. Add support for specific version for ```#pragma cling load("libbase" VERSION)```. Where VERSION could be a define in the header. Maybe also add a GUID that can be validated in the symbols to ensure library is actually for the desired project.
