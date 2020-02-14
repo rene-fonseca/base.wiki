@@ -71,14 +71,19 @@ FormatOutputStream& operator<<(FormatOutputStream& stream, const MyClass& value)
 void doit()
 {
   fout << Format::subst("The value is '%1'.", MyClass()) << ENDL;
+}
+```
 
+```Format::subst()``` has been implemented so it avoids use of temporary buffers for common cases. You can also use the equivalent % with Subst():
+
+```cpp
+void doit()
+{
   fout << "Values %1 %2 %3 %4." %
     Subst(true, -123, Array<int>({1,-5,9,-11}), (String("=") * 64).native()) << ENDL;
   // native() call is just for illustration here - avoid this since it will be less efficient
 }
 ```
-
-```Format::subst()``` has been implemented so it avoids use of temporary buffers for common cases.
 
 ## ANSI escape codes
 
