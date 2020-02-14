@@ -48,3 +48,5 @@ https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filte
 6. Add support for specific version for ```#pragma cling load("libbase" VERSION)```. Where VERSION could be a define in the header. Maybe also add a GUID that can be validated in the symbols to ensure library is actually for the desired project.
 
 7. Would like to have support for a "fixed named" default symbol for the entry function so it doesn't have to be specified on the command line or needs to be set in the source files due to the name depending on the filename.
+
+8. Not sure how to pass arguments from the command line to std main. Would expect something like ```cling -std=c++11 -LRelease -I . testsuite/unittesting.cpp -- --externals```. Which would call main(2, ["testsuite/unittesting.cpp", "--externals"]). Passing arguments using C++ code is not desired since it wont be compatible with shell scripts.
