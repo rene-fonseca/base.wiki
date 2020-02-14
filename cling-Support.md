@@ -12,7 +12,7 @@ cling -std=c++11 -LDebug -I . -U NDEBUG -D_COM_AZURE_DEV__BASE__DEBUG
 
 When running and you need to check if you are in Debug or Release mode you can simply run ```sizeof(DynamicObject)```. 8 bytes will mean release and 16 will mean debug.
 
-BASE includes a shorthand ```start()``` entry point when using *cling*. This will run the application with arguments set to just "cling".
+BASE includes a shorthand ```start()``` entry point when using *cling*. ```start()``` takes any number of string literals and passes them on to the std++ ```main()```. This will run the application with arguments set to just "cling".
 ```cpp
 #include <testsuite/Array.cpp>
 start()
@@ -26,7 +26,7 @@ start()
 
 Running from the command line:
 ```shell
-cling -std=c++11 -LRelease -I . testsuite/unittesting.cpp 'start();'
+cling -std=c++11 -LRelease -I . testsuite/unittesting.cpp 'start("--externals")'
 ```
 
 Wishlist for *cling*:
