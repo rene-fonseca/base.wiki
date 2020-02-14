@@ -71,6 +71,10 @@ FormatOutputStream& operator<<(FormatOutputStream& stream, const MyClass& value)
 void doit()
 {
   fout << Format::subst("The value is '%1'.", MyClass()) << ENDL;
+
+  fout << "Values %1 %2 %3 %4." %
+    Subst(true, -123, Array<int>({1,-5,9,-11}), (String("=") * 64).native()) << ENDL;
+  // native() call is just for illustration here - avoid this since it will be less efficient
 }
 ```
 
