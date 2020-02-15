@@ -29,8 +29,8 @@ Running from the command line:
 cling -std=c++11 -LRelease -I . testsuite/unittesting.cpp 'start("--externals")'
 ```
 
-Wishlist for *cling*:
-1. #pragma to provide help/API URL per library for use with '?'. E.g.:
+Wishlist for *xeus* / *cling*:
+1. #pragma to provide help/API URL per library for use with '?'. Alternative a manifest with info could be exported by the library. E.g.:
 >#pragma add_api_url(namespace url convention)
 
 >#pragma add_api_url(base https://rene-fonseca.github.io/base-api/ DOXYGEN)
