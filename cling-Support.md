@@ -52,3 +52,5 @@ https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filte
 8. Not sure how to pass arguments from the command line to std main. Would expect something like ```cling -std=c++11 -LRelease -I . testsuite/unittesting.cpp -- --externals```. Which would call main(2, ["testsuite/unittesting.cpp", "--externals"]). Passing arguments using C++ code is not desired since it wont be compatible with shell scripts.
 
 9. Need a proper way to detect xeus runtime to handle redirect to stdout/stderr.
+
+10. It would be nice to have a way to handle the entry function of some code. See use of APPLICATION_STUB macro. It different code with their own conflicting entry functions could be included without error it would be easier to demo. Maybe a special tag could be added in the relevant files that would allow running without knowing the name of the function.
