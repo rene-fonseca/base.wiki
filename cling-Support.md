@@ -1,5 +1,7 @@
 BASE works with *cling*.
 
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/rene-fonseca/base/master)
+
 Run release build by providing search folder for the library and the include files:
 ```shell
 cling -std=c++11 -LRelease -I .
