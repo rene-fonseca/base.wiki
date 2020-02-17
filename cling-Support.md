@@ -1,6 +1,6 @@
 BASE works with *cling*.
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/rene-fonseca/base/master)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/rene-fonseca/base/master?urlpath=lab)
 
 Run release build by providing search folder for the library and the include files:
 ```shell
