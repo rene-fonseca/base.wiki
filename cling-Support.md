@@ -56,4 +56,5 @@ https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filte
 10. It would be nice to have a way to handle the entry function of some code. See use of APPLICATION_STUB macro. It different code with their own conflicting entry functions could be included without error it would be easier to demo. Maybe a special tag could be added in the relevant files that would allow running without knowing the name of the function.
 
 11. Would be nice if there was a way to define how to present custom types in cling without dependency on non-standard libs. This would allow code to be moved into cpp from header.
-```[[cling::bundle]] std::map<std::string, std::string> cling_value2bundle(const MyType& value);```
+```[[cling::bundle]] std::map<std::string, std::string> cling_value2bundle(const MyType& value);```. It would be nice if it was possible to tell cling to use a template function to do the bundling for an entire namespace.
+```#pragma cling get_bundle_representation(mynamespace somenamespace::myfunction)```.
