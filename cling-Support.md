@@ -1,6 +1,7 @@
 BASE works with *cling*.
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/rene-fonseca/base/master?urlpath=lab)
+[![](https://images.microbadger.com/badges/version/renefonseca/jupyter-cling.svg)](https://microbadger.com/images/renefonseca/jupyter-cling)
 
 Run release build by providing search folder for the library and the include files:
 ```shell
