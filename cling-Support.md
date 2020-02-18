@@ -59,6 +59,7 @@ https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filte
 
 9. Need a proper way to detect xeus runtime to handle redirect to stdout/stderr. It is desired to avoid a specific xeus/cling build of the code. So detection should not give any runtime overhead. It would be best if we can detect cling at runtime using only existing POSIX API. E.g. if cling automatically set a unique environment variable(s) ```_XEUS_ENGINE=SOMEINFO _CLING_JIT=SOMEINFO```.
 BASE detection is indirect via env "JPY_PARENT_PID" - see https://github.com/rene-fonseca/base/blob/2c26b902fe9b146a7bf2f9ff5947953799fcd893/base/Base.cpp#L116
+The redirection hook is done at https://github.com/rene-fonseca/base/blob/e0f48d3ae5ba865c2977ffa7a51257baebda3103/base/initialization.cpp#L392-L436.
 
 10. It would be nice to have a way to handle the entry function of some code. See use of APPLICATION_STUB macro. It different code with their own conflicting entry functions could be included without error it would be easier to demo. Maybe a special tag could be added in the relevant files that would allow running without knowing the name of the function.
 BASE example: https://github.com/rene-fonseca/base/blob/master/testsuite/Array.cpp#L105
