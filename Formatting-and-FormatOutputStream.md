@@ -1,3 +1,5 @@
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/rene-fonseca/base/master?urlpath=lab/tree/notebooks/Format.ipynb)
+
 BASE uses ```FormatOutputStream``` for formatting of types to string stream similar to std C++ for ```std::cout``` and ```std::cerr```. But ```FormatOutputStream``` has some nice features and conventions over std C++. The corresponding stdout and stderr streams are called ```fout``` and ```ferr```, respectively. In general you just use these as you would use ```std::cout``` and ```std::cerr```. If you use both streams you can expect output buffer issues.
 
 ```cpp
