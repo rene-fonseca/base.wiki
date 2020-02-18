@@ -57,7 +57,7 @@ https://dev.azure.com/renefonseca/base/_search?text=&type=code&pageSize=25&filte
 
 8. Not sure how to pass arguments from the command line to std main. Would expect something like ```cling -std=c++11 -LRelease -I . testsuite/unittesting.cpp -- --externals```. Which would call main(2, ["testsuite/unittesting.cpp", "--externals"]). Passing arguments using C++ code is not desired since it wont be compatible with shell scripts.
 
-9. Need a proper way to detect xeus runtime to handle redirect to stdout/stderr. It is desired to avoid a specific xeus/cling build. So detection should not give any runtime overhead.
+9. Need a proper way to detect xeus runtime to handle redirect to stdout/stderr. It is desired to avoid a specific xeus/cling build of the code. So detection should not give any runtime overhead. It would be best if we can detect cling at runtime using only existing POSIX API. E.g. if cling automatically set a unique environment variable(s) ```_XEUS_ENGINE=SOMEINFO _CLING_JIT=SOMEINFO```.
 BASE detection is indirect via env "JPY_PARENT_PID" - see https://github.com/rene-fonseca/base/blob/2c26b902fe9b146a7bf2f9ff5947953799fcd893/base/Base.cpp#L116
 
 10. It would be nice to have a way to handle the entry function of some code. See use of APPLICATION_STUB macro. It different code with their own conflicting entry functions could be included without error it would be easier to demo. Maybe a special tag could be added in the relevant files that would allow running without knowing the name of the function.
@@ -65,5 +65,5 @@ BASE example: https://github.com/rene-fonseca/base/blob/master/testsuite/Array.c
 
 11. Would be nice if there was a way to define how to present custom types in cling without dependency on non-standard libs. This would allow code to be moved into cpp from header.
 ```[[cling::bundle]] std::map<std::string, std::string> cling_value2bundle(const MyType& value);```. It would be nice if it was possible to tell cling to use a template function to do the bundling for an entire namespace.
-```#pragma cling get_bundle_representation(mynamespace somenamespace::myfunction)```. It would also be good to have a name specific to cling *mime_bundle_repr* - *cling_get_mime_bundle* since the function needs to be put into the same namespace as the type being converted. Maybe we could return the JSON code directly and avoid dependency on anything but a string value. It would be best if we can detect cling at runtime using only existing POSIX API. E.g. if cling automatically set a unique environment variable(s) ```_XEUS_ENGINE=SOMEINFO _CLING_JIT=SOMEINFO```.
+```#pragma cling get_bundle_representation(mynamespace somenamespace::myfunction)```. It would also be good to have a name specific to cling *mime_bundle_repr* - *cling_get_mime_bundle* since the function needs to be put into the same namespace as the type being converted. Maybe we could return the JSON code directly and avoid dependency on anything but a string value.
 The main integration for BASE is available at https://github.com/rene-fonseca/base/blob/master/base/features.h#L262-L300
