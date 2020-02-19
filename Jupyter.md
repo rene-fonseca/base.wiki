@@ -20,3 +20,5 @@ docker run -it -e JUPYTER_ENABLE_LAB=1 --rm -p 8888:8888 renefonseca/jupyter-cli
 ```
 
 Follow the presented instructions to open Jupyter in your browser.
+
+![](https://user-images.githubusercontent.com/58829966/74880735-20cb7700-536c-11ea-9779-f3b50ec43608.png)
