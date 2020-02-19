@@ -1,8 +1,8 @@
 Examples:
-https://github.com/rene-fonseca/base/blob/master/notebooks/Array.ipynb
-https://github.com/rene-fonseca/base/blob/master/notebooks/List.ipynb
-https://github.com/rene-fonseca/base/blob/master/notebooks/Map.ipynb
-https://github.com/rene-fonseca/base/blob/master/notebooks/Set.ipynb
+* https://github.com/rene-fonseca/base/blob/master/notebooks/Array.ipynb
+* https://github.com/rene-fonseca/base/blob/master/notebooks/List.ipynb
+* https://github.com/rene-fonseca/base/blob/master/notebooks/Map.ipynb
+* https://github.com/rene-fonseca/base/blob/master/notebooks/Set.ipynb
 
 BASE has its own implementation of the commonly used containers. Arrays, lists, sets, maps, and binary tress.
 
