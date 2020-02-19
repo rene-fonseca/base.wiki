@@ -74,4 +74,4 @@ The main integration for BASE is available at https://github.com/rene-fonseca/ba
 
 12. I would like a way to tell cling to use a *mime_bundle_repr* for an entire inheritance tree. This would allow me to say tag the main *Exception* class and get all inherited exceptions to use the *mime_bundle_repr* from *Exception*. That way I do not have to add one *mime_bundle_repr* for each exception. And I can avoid having derived projects to add these also for their own types.
 
-13. How do we get cling to dump the *mime_bundle_repr* for a thrown type? `throw std::runtime_error("My message.")` works find but this doesn't work for non-std types. And *mime_bundle_repr* is currently not used for these throws.
+13. How do we get cling to dump the *mime_bundle_repr* for a thrown type? `throw std::runtime_error("My message.")` works find but this doesn't work for non-std types. And *mime_bundle_repr* is currently not used for these throws. See https://github.com/rene-fonseca/base/blob/master/notebooks/Exception.ipynb.
