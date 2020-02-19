@@ -1,6 +1,7 @@
 **ATTENTION: If you want to use Jupyter locally you should run it inside a Docker. This is not specific to C++ but also applies to Python and similar unrestricted environments.**
 
 Before you setup Jupyter locally you can try it out online via mybinder.org:
+![](https://mybinder.org/static/logo.svg?v=f9f0d927b67cc9dc99d788c822ca21c0)
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/rene-fonseca/base/master?urlpath=lab)
 [![](https://images.microbadger.com/badges/version/renefonseca/jupyter-cling.svg)](https://microbadger.com/images/renefonseca/jupyter-cling)
 
