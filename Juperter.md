@@ -11,7 +11,7 @@ Before you setup Jupyter locally you can try it out online via mybinder.org:
 docker pull renefonseca/jupyter-cling:latest
 ```
 
-3. And finally run simple run it with a command like this:
+3. And finally simply run Jupyter with a command like this:
 ```shell
 docker run -it -e JUPYTER_ENABLE_LAB=1 --rm -p 8888:8888 renefonseca/jupyter-cling:latest
 ```
