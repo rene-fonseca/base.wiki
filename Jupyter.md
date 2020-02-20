@@ -25,6 +25,6 @@ Note that you can use this image for testing Std C++ also. You do not need to us
 
 ![](https://user-images.githubusercontent.com/58829966/74880735-20cb7700-536c-11ea-9779-f3b50ec43608.png)
 
-## Performance
+### Performance
 
 Using C++ allows you to share data directly between threads within the same process. Python uses a global shared lock which can prevent efficient multi-threading. To workaround this limitation you will commonly use multiple processes to ensure independent computations. However, this approach makes it more complicated to transfer data around or to work concurrently on the same mutable data.
