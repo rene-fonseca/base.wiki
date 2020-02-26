@@ -61,3 +61,21 @@ void run()
   instances = getInstanceDestructionCount<MyObject>();
 }
 ```
+
+## Memory Dump
+
+If you need to see the memory content you can use the MemoryDump class.
+
+```cpp
+MemoryDump dump(buffer, 128);
+fout << dump << ENDL;
+```
+
+```
+ offset    0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f  0123456789abcdef
+--------  -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  ----------------
+00000000  53 6f 6d 65 20 73 74 72 69 6e 67 2e 00 0d 0e 0f  Some string.....
+00000010  10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f  ................
+00000020  20 21 22 23 24 25 26 27 28 29 2a 2b 2c 2d 2e 2f   !"#$%&'()*+,-./
+00000030  30 31 32 33 34 35 36 37 38 39 3a 3b 3c 3d 3e 3f  0123456789:;<=>?
+```
