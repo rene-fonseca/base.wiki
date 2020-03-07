@@ -52,3 +52,7 @@ EXPORTS:
   [0] MEMORY SIZE=64 kB
   [1] FUNCTION [i32] add(i32, i32)
 ```
+
+## Profiling
+
+The WebAssembly integration automatically supports the Profiler for any calls and callbacks. See https://github.com/rene-fonseca/base/wiki/Profiler.
