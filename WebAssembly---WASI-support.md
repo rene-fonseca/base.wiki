@@ -20,3 +20,24 @@ Stack traces are currently not supported.
 ## Theading
 
 WASI/wasmtime runs single threaded only for now.
+
+## WebAssembly from shell
+
+BASE includes a testsuite example called `wasm` to use WebAssembly from the shell. The tool allows you to run WASM and WAT directly.
+
+The example automatically recognizes WASM and WAT formats. You can run an exported function with arguments like this:
+
+```shell
+./testsuite/Debug/wasm --run other/webassembly/add.wat add 123 234
+```
+
+You will get the result *357* printed.
+
+You can also link WASM/WAT modules similar to how Windows DLL work.
+
+```shell
+./testsuite/Debug/wasm --log --import math=other/webassembly/add.wat other/webassembly/start.wat _start
+BIND TO EXPORT [1] math [i32] add(i32, i32)
+2020-03-07T15:15:55.384110Z CALLBACK (i32: 31623=0x7b87) add(i32: 19281=0x4b51, i32: 12342=0x3036)
+2020-03-07T15:15:55.384401Z CALL () _start()
+```
