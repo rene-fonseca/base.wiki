@@ -53,6 +53,16 @@ EXPORTS:
   [1] FUNCTION [i32] add(i32, i32)
 ```
 
+```shell
+./testsuite/Debug/wasm --dump other/webassembly/start.wat 
+IMPORTS:
+  [0] [i32] math!add(i32, i32)
+EXPORTS:
+  [0] MEMORY SIZE=64 kB
+  [1] FUNCTION [] _start()
+  [2] FUNCTION [i32] _add(i32, i32)
+```
+
 ## Profiling
 
 The WebAssembly integration automatically supports the Profiler for any calls and callbacks. See https://github.com/rene-fonseca/base/wiki/Profiler.
