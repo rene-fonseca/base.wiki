@@ -33,11 +33,22 @@ The example automatically recognizes WASM and WAT formats. You can run an export
 
 You will get the result *357* printed.
 
-You can also link WASM/WAT modules similar to how Windows DLL work.
+You can also link WASM/WAT modules similar to how Windows DLL implementation works. The library binding validates function type automatically.
 
 ```shell
 ./testsuite/Debug/wasm --log --import math=other/webassembly/add.wat other/webassembly/start.wat _start
 BIND TO EXPORT [1] math [i32] add(i32, i32)
 2020-03-07T15:15:55.384110Z CALLBACK (i32: 31623=0x7b87) add(i32: 19281=0x4b51, i32: 12342=0x3036)
 2020-03-07T15:15:55.384401Z CALL () _start()
+```
+
+You can view imports and exports for a module by:
+
+```shell
+./testsuite/Debug/wasm --dump other/webassembly/add.wat
+IMPORTS:
+  NONE
+EXPORTS:
+  [0] MEMORY SIZE=64 kB
+  [1] FUNCTION [i32] add(i32, i32)
 ```
