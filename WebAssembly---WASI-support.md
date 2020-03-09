@@ -1,3 +1,9 @@
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/rene-fonseca/base/master?urlpath=lab)
+[![](https://images.microbadger.com/badges/version/renefonseca/jupyter-cling.svg)](https://microbadger.com/images/renefonseca/jupyter-cling)
+
+Example notebook:
+https://github.com/rene-fonseca/base/blob/master/notebooks/WebAssembly.ipynb
+
 As WASI and wasmtime are extended we only need to remove the special cases marked in the code with "=_COM_AZURE_DEV__BASE__WASI".
 
 All relevant places are listed here:
